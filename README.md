@@ -1,1 +1,2 @@
 # Newton-s-Method
+This is a script that solves for roots of equations using Newton's method. Newton's method is a numerical solver that can solve equations assuming there is a convenient derivative for the original function that we are trying to solve. This iterative method solves the original function by solving $x_{n+1}=x_n-\frac{f(x_n)}{f'(x_n)}$. This code is written so that it has multiple initial values in the attempt to capture all possible roots of the function provided, but can easily be updated if there is a specific $x_0$ value that is more convenient. 
